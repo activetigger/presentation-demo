@@ -1,21 +1,22 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<script src="2026-07-JADT-slides_files/libs/clipboard/clipboard.min.js"></script>
-<script src="2026-07-JADT-slides_files/libs/quarto-html/tabby.min.js"></script>
-<script src="2026-07-JADT-slides_files/libs/quarto-html/popper.min.js"></script>
-<script src="2026-07-JADT-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
-<link href="2026-07-JADT-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="2026-07-JADT-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="2026-07-JADT-slides_files/libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+<script src="2026-Namur_files/libs/clipboard/clipboard.min.js"></script>
+<script src="2026-Namur_files/libs/quarto-html/tabby.min.js"></script>
+<script src="2026-Namur_files/libs/quarto-html/popper.min.js"></script>
+<script src="2026-Namur_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="2026-Namur_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="2026-Namur_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="2026-Namur_files/libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.9.36">
 
-  <meta name="author" content="É. Schultz, J. Boelaert, A. Morin, A. Claesson, E. Bonutti D’Agostini, A. Chatelain, É. Ollion">
+  <meta name="author" content="Émilien Schultz / CSS@IPP">
+  <meta name="dcterms.date" content="2026-11-17">
   <title>ActiveTigger </title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
-  <link rel="stylesheet" href="2026-07-JADT-slides_files/libs/revealjs/dist/reset.css">
-  <link rel="stylesheet" href="2026-07-JADT-slides_files/libs/revealjs/dist/reveal.css">
+  <link rel="stylesheet" href="2026-Namur_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="2026-Namur_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -32,11 +33,11 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="2026-07-JADT-slides_files/libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
-  <link href="2026-07-JADT-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
-  <link href="2026-07-JADT-slides_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
-  <link href="2026-07-JADT-slides_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
-  <link href="2026-07-JADT-slides_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <link rel="stylesheet" href="2026-Namur_files/libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+  <link href="2026-Namur_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="2026-Namur_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="2026-Namur_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="2026-Namur_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
   <style type="text/css">
     .reveal div.sourceCode {
       margin: 0;
@@ -131,165 +132,310 @@
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">ActiveTigger <img data-src="img/at.png" height="100"></h1>
-  <p class="subtitle">An open source collaborative text annotation software for computational social sciences</p>
+  <p class="subtitle">Annotating and classifying text at scale for the social sciences</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-<a href="https://eschultz.fr">É. Schultz</a>, J. Boelaert, A. Morin, A. Claesson, E. Bonutti D’Agostini, A. Chatelain, É. Ollion 
+Émilien Schultz / CSS@IPP 
 </div>
         <p class="quarto-title-affiliation">
-            CREST – Groupe ENSAE-ENSAI – Institut Polytechnique de Paris – CSS@IPP · JADT 2026, Palermo
+            SHS Impulse
           </p>
     </div>
 </div>
 
+  <p class="date">17 November 2026</p>
 </section>
-<section id="activetigger-a-new-tool" class="slide level2">
-<h2>ActiveTigger = a new tool</h2>
+<section id="today" class="slide level2">
+<h2>Today</h2>
+<p><strong>Introduction</strong></p>
 <ul>
-<li>Why a new tool for text annotation ?</li>
-<li>Some elements of its general philosophy !</li>
-<li>… and a demo rather a long discourse</li>
+<li>Why ActiveTigger, and what it is</li>
+<li>What it has been used for</li>
+<li>The workflow, from codebook to predictions</li>
 </ul>
-
-<img data-src="img/capture.png" class="quarto-figure quarto-figure-center r-stretch"></section>
-<section id="why-a-new-tool" class="slide level2">
-<h2>Why a new tool ?</h2>
-<ul>
-<li>Initially, a recurring need: <strong>put labels on large text corpora</strong>
-<ul>
-<li>Traing classifiers usually needs specific programming skills…</li>
-</ul></li>
-<li>Small LLM (BERT) can be useful once fine-tuned, especially to scale
-<ul>
-<li>And with embeddings possibility to train classic ML</li>
-</ul></li>
-<li>Need for reproducible and <strong>on-premises</strong> solutions
-<ul>
-<li>Sensitive data, GDPR, reproducibility, …</li>
-</ul></li>
-</ul>
+<p><strong>Demo</strong></p>
+<p><strong>Discussion</strong></p>
 </section>
-<section id="introducing-activetigger" class="slide level2">
-<h2>Introducing ActiveTigger</h2>
-<p><em>An open source tool to collaboratively annotate text corpora and train classifiers with active learning to speed up annotation.</em></p>
-<p>Prototype ~2020 from research practices (J. Boelaert &amp; É. Ollion) <span class="math inline">\(\rightarrow\)</span> refacto &amp; public <strong>v1.0.0 released in May 2026</strong></p>
+<section id="a-common-problem-in-the-social-sciences" class="slide level2">
+<h2>A common problem in the social sciences</h2>
+<p><em>You have far more text than you can read, and categories that are your own.</em></p>
 <ul>
-<li><strong>Document-level</strong> annotation of large corpora of short texts</li>
-<li><strong>Sensible defaults first</strong>, customization later – avoid overwhelming non-experts</li>
-<li><strong>End-to-end integration</strong> in a single platform
+<li>Press articles, parliamentary debates, abstracts, social media posts, open-ended survey answers…</li>
+<li>The categories come from <strong>your</strong> research question, not from an off-the-shelf tool</li>
+<li>Reading and coding everything by hand does not scale beyond a few thousand texts</li>
+</ul>
+<p><strong>The approach</strong>: annotate a small part by hand, train a model to reproduce your coding, and apply it to the whole corpus, while measuring how well it does.</p>
+<p><em>Everything can be done with a spreadsheet and code.</em> <strong>ActiveTigger makes it accessible, collaborative and faster.</strong></p>
+</section>
+<section id="what-is-activetigger-why-another-tool" class="slide level2">
+<h2>What is ActiveTigger? Why another tool ?</h2>
+<p>An open source, collaborative text annotation software for computational social sciences.</p>
 <ul>
-<li>Some thoughts on the UX</li>
+<li><strong>Born from research practice</strong>: an R prototype by É. Ollion and J. Boelaert (2023), rebuilt to scale and to support a community of users</li>
+<li><strong>No code needed</strong>: a web interface, with access to GPU resources depending on the instance</li>
+<li><strong>Collaborative</strong>: several annotators on the same project, shared codebook</li>
+<li><strong>Guided</strong>: the steps are structured so that a project keeps moving forward</li>
+</ul>
+<p>Developed by the <a href="https://www.css.cnrs.fr/">CSS@IPP</a> group at CREST, with a scientific committee, support from Ouestware, funding from DRARI/Progedo and a lot of feedback from users.</p>
+<blockquote>
+<p>🏆 Awarded the <a href="https://www.enseignementsup-recherche.gouv.fr/fr/remise-des-prix-science-ouverte-edition-2026-104526">2026 French Open Science Prize for Free Research Software</a></p>
+</blockquote>
+</section>
+<section id="guiding-values" class="slide level2">
+<h2>Guiding values</h2>
+<ul>
+<li><strong>Augment the researcher in a controlled way, not replace them</strong></li>
+<li>Support exploration, ideation and discussion around the data
+<ul>
+<li>Add dedicated features for social sciences (shortcuts, exploration, vizualisation, etc.)</li>
+<li>End-to-end integration with an attempt to be pedagogical</li>
 </ul></li>
+<li>Keep control over the code and the components: open and everything could be auditable</li>
+<li>Evolve with research needs, through new collaborations around the instrument</li>
 </ul>
-</section>
-<section id="what-are-the-main-use-cases" class="slide level2">
-<h2>What are the main use cases ?</h2>
-<ul>
-<li><strong>Annotate quickly a large corpus</strong> – fine-tune models from the interface, use <strong>active learning</strong> to accelerate</li>
-<li><strong>Collaboratively stabilize a codebook</strong> – multiple users + inter-annotator agreement</li>
-<li><strong>Identify and retrieve documents of interest</strong> – BERTopic, regex filters, projections</li>
-<li><strong>Teach NLP</strong> – hands-on experience of a full supervised pipeline, no code required</li>
-</ul>
-</section>
-<section id="a-growing-community" class="slide level2">
-<h2>A growing community</h2>
-<ul>
-<li>Dozens of research projects since 2023 with published studies
-<ul>
-<li><a href="https://shs.cairn.info/revue-actes-de-la-recherche-en-sciences-sociales-2025-3-4-page-126?lang=fr">gender in French social sciences (Boelaert et al.&nbsp;2025)</a>, <a href="https://shs.cairn.info/revue-revue-francaise-de-science-politique-2025-3-page-IX?lang=fr">The cost of the visibility of MPs on Twitter (Claesson 2025)</a></li>
-</ul></li>
-<li>Available dev instance <span class="citation" data-cites="CREST">@CREST</span> (with ~&nbsp;150 users)</li>
-</ul>
-<p>Available code &amp; docs</p>
-<ul>
-<li>Code: <code>github.com/activetigger/activetigger</code></li>
-<li>Docs: <code>activetigger.com/documentation</code> · Discord community</li>
-<li>Videos are on their way</li>
-</ul>
-</section>
-<section id="demo" class="slide level2">
-<h2>Demo</h2>
-<p><em>How prominent is gender-related research in French social science publications?</em></p>
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="img/active-tigger-overview.svg" class="quarto-figure quarto-figure-center" style="height:75.0%"></p>
-</figure>
+<div class="callout callout-note callout-style-simple">
+<div class="callout-body">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-content">
+<p>Leverage the possibility of small open source pre-trained models</p>
+</div>
+</div>
 </div>
 </section>
-<section id="connect" class="slide level2">
-<h2>Connect</h2>
-<p><a href="https://demo.activetigger.com">https://demo.activetigger.com</a></p>
-<p><strong>account : jadt{0-50} (same password)</strong></p>
-
-<img data-src="img/qrcode.png" class="quarto-figure quarto-figure-center r-stretch"></section>
-<section>
-<section id="more-information" class="title-slide slide level1 center">
-<h1>More information</h1>
-
-</section>
-<section id="main-features-1-annotate-represent" class="slide level2">
-<h2>Main features (1): annotate &amp; represent</h2>
+<section id="what-it-has-been-used-for" class="slide level2">
+<h2>What it has been used for</h2>
+<p><strong>Published research</strong></p>
 <ul>
-<li><strong>Projects</strong>: CSV / Parquet / XLSX import, stratified train/validation/test split, shared across users</li>
-<li><strong>Annotation</strong>: multiclass &amp; multilabel schemes, integrated codebook, history, filters (label, user, regex, prediction), comments</li>
-<li><strong>Text representations</strong>: sentence-transformers embeddings, fastText, DFM, regex features</li>
-<li><strong>Exploration</strong>: tabular view, 2D projections (UMAP / t-SNE), BERTopic topic models</li>
+<li><a href="https://shs.cairn.info/revue-actes-de-la-recherche-en-sciences-sociales-2025-3-4-page-126?lang=fr"><em>La part du genre</em></a>: gender and intersectional approaches in French social sciences (Boelaert et al., 2025)</li>
+<li><a href="https://shs.cairn.info/revue-revue-francaise-de-science-politique-2025-3-page-IX"><em>Le prix de la visibilité</em></a>: online interactions with French MPs (Claesson, 2025)</li>
+<li>And others …</li>
 </ul>
 </section>
-<section id="main-features-2-train-evaluate-predict" class="slide level2">
-<h2>Main features (2): train, evaluate, predict</h2>
+<section id="the-idea-in-three-notions" class="slide level2">
+<h2>The idea in three notions</h2>
+<p><strong>Supervised learning</strong></p>
 <ul>
-<li><strong>Selection strategies</strong>: random, sequential, and active learning (max entropy, target-label probability…)</li>
-<li><strong>Two families of classifiers</strong>:
+<li>Human annotations are the examples; a model learns to reproduce them and is evaluated on texts it has never seen</li>
+</ul>
+<p><strong>Active learning</strong></p>
 <ul>
-<li><em>Quick models</em>: scikit-learn classifiers on features, cross-validated, trained in seconds</li>
-<li><em>BERT models</em>: Hugging Face fine-tuning, key hyperparameters exposed, loss curves</li>
-</ul></li>
-<li><strong>Evaluation</strong>: precision / recall / F1 per class, macro F1, confusion matrices, misclassified examples – computed separately on train / validation / test</li>
-<li><strong>Inference &amp; export</strong>: predict on the full dataset or external files; export annotations, features, models, predictions</li>
-<li><em>(Experimental)</em> generative panel: prompt external LLM APIs, compare with human annotations</li>
+<li>Instead of annotating at random, a quick model points you to the texts it is most uncertain about</li>
+<li>Fewer annotations for a better training set</li>
+</ul>
+<p><strong>Fine-tuning a BERT model</strong></p>
+<ul>
+<li>A pre-trained language model of reasonable size, specialised on your categories</li>
+<li>Light enough to classify hundreds of thousands of texts on a single GPU</li>
 </ul>
 </section>
-<section id="does-it-hold-up-validation" class="slide level2">
-<h2>Does it hold up? Validation</h2>
-<p><strong>Reproducibility</strong> – fine-tuning benchmark on a published stance-detection dataset (Luo et al.&nbsp;2021, global warming, 3 labels):</p>
-<ul>
-<li>Original BERT-base baseline: accuracy 71% [0.64–0.77]</li>
-<li>ActiveTigger, same parameters: accuracy 0.69–0.72, within the reported confidence interval</li>
-<li>The dataset ships with ActiveTigger so anyone can reproduce</li>
-</ul>
-<p><strong>Robustness</strong> – stress tests on a fresh cloud GPU server (13 min install):</p>
-<ul>
-<li>10 simultaneous projects with BERT trainings: queue handled correctly, delay &lt; 0.8s</li>
-<li>10 users annotating the same project: all operations OK, delay &lt; 0.4s</li>
-</ul>
+<section id="the-workflow-of-a-project" class="slide level2">
+<h2>The workflow of a project</h2>
+<div class="columns">
+<div class="column" style="width:58%;">
+<ol start="0" type="1">
+<li><strong>Prepare your data</strong> (outside ActiveTigger): one table, an id column, a text column</li>
+<li><strong>Create a project</strong>: train, validation and test sets</li>
+<li><strong>Define the codebook</strong>: labels and their definitions</li>
+<li><strong>Annotate</strong>: random, search, active learning</li>
+<li><strong>Train models</strong>: quick models, then BERT</li>
+<li><strong>Select a model</strong> on the validation set</li>
+<li><strong>Evaluate it</strong> on the test set</li>
+<li><strong>Predict</strong> on the whole dataset and export</li>
+</ol>
+</div><div class="column" style="width:42%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/process.png" class="quarto-figure quarto-figure-center" height="520"></p>
+</figure>
+</div>
+</div></div>
+<aside class="notes">
+<p>Train set: to train models. Validation set: to compare models and hyperparameters. Test set: to assess the selected model, once, at the end.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="limitations-roadmap" class="slide level2">
-<h2>Limitations &amp; roadmap</h2>
-<p><strong>Current limitations for an instance</strong></p>
+<section id="around-the-core-workflow" class="slide level2">
+<h2>Around the core workflow</h2>
+<p><strong>Explore</strong></p>
 <ul>
-<li>Single-GPU deployments, a few dozen users</li>
-<li>Exports don’t yet capture full project state</li>
+<li>Tabular view with filters, lexicometry, topic models with BERTopic</li>
+<li>2D projection of the corpus: select an area and annotate it</li>
+</ul>
+<p><strong>Collaborate</strong></p>
+<ul>
+<li>Several annotators, comparison and curation of annotations, agreement metrics</li>
+</ul>
+<p><strong>Experimental</strong></p>
+<ul>
+<li>Image projects: annotate images instead of text</li>
+<li>Span annotation for named entity recognition (NER), multilabel schemes</li>
+<li>Generative uses : run prompts on your texts through external or local providers (OpenAI, OpenRouter, Ollama, HuggingFace…)</li>
+</ul>
+<aside class="notes">
+<p>Experimental features are under active development: they may change, and may not be enabled on every instance.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="could-a-generative-model-have-done-it" class="slide level2">
+<h2>Could a generative model have done it?</h2>
+<p>If the codebook is already optimal, <strong>yes</strong>. It rarely is.</p>
+<ul>
+<li>Annotating is how you get to know your data and question your categories</li>
+<li>A fine-tuned model is evaluated against your own annotations, with explicit metrics</li>
+</ul>
+<p>Things to weigh for your own project:</p>
+<ul>
+<li>How subjective is the task? How sensitive are the data?</li>
+<li>Economic and environmental cost on a large corpus</li>
+<li>Replicability: a model you own and can share vs.&nbsp;a remote service that changes</li>
+</ul>
+<p>The two are complementary: generative models are useful to explore, to pre-annotate, or to challenge a codebook.</p>
+</section>
+<section id="getting-started" class="slide level2">
+<h2>Getting started</h2>
+<ul>
+<li>Everything is on <a href="https://activetigger.com">activetigger.com</a>: account request, <a href="https://activetigger.com/documentation">documentation</a>, GitHub, Discord</li>
+<li>Or deploy your own instance: the code is open source</li>
 </ul>
 <p><strong>Roadmap</strong></p>
 <ul>
-<li>Task management refactoring <span class="math inline">\(\rightarrow\)</span> multi-GPU, larger communities</li>
-<li>Stable evaluation framework (reference datasets, versioned benchmarks)</li>
-<li>Generative panel co-designed with the social science community</li>
-<li>Full project archiving for re-executable annotation campaigns</li>
+<li>Better integration of generative models</li>
+<li>Expand image annotation</li>
+<li>Visualisation for large datasets</li>
 </ul>
+<p><strong>A research tool which evolves with its community</strong></p>
+<div class="callout callout-note callout-titled callout-style-simple">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>How to cite</strong></p>
+</div>
+<div class="callout-content">
+<p>Schultz, E., Boelaert, J., Morin, A., Bonutti D’Agostini, E., Claesson, A., Ollion, É., &amp; Chatelain, A. (2026). ActiveTigger: An open source collaborative text annotation software for computational social sciences. <em>Proceedings of JADT 2026</em>, Palermo, Italy, July 8–10, 2026.</p>
+</div>
+</div>
+</div>
 </section>
-<section id="takeaways" class="slide level2">
-<h2>Takeaways</h2>
+<section id="a-demo-la-part-du-genre" class="slide level2">
+<h2>A demo: <em>La part du genre</em></h2>
+<p><strong>How has attention to gender evolved in French social science literature?</strong></p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/partdugenre.png" class="quarto-figure quarto-figure-center" height="230"></p>
+</figure>
+</div>
 <ul>
-<li>ActiveTigger = <strong>end-to-end, collaborative, open source</strong> annotation platform for social sciences</li>
-<li>Encodes supervised-learning best practices in the interface</li>
-<li>Active learning as the bridge between <strong>human annotation and automation</strong></li>
-<li>Validated, in production, and driven by a research community</li>
+<li><strong>Data</strong>: abstracts of articles published in French social science journals, 2000–2022</li>
+<li>~30,000 articles, split at sentence level: 50,000 rows</li>
+<li>Metadata: journal, discipline, share of women among co-authors</li>
+<li>A column of existing annotations used as gold standard</li>
 </ul>
-<p><strong>Try it</strong>: request an account or deploy your own instance - <a href="emilien.schultz@ensae.fr">emilien.schultz@ensae.fr</a></p>
+<p><strong>The task</strong>: one label, “gender” / “not gender”, with a broad definition (gender relations, gendered aspects of social processes…).</p>
+</section>
+<section id="lets-do-it-for-real" class="slide level2">
+<h2>Let’s do it for real</h2>
+<p>Have a look on the example “La part du genre”, and then:</p>
+<ul>
+<li>Identify a theme you want to classify in the social science articles</li>
+<li>Annotate your scheme</li>
+<li>Train a model</li>
+</ul>
+<p><a href="https://mensuel.framapad.org/p/cshzlsxyez-aop8">Access to ActiveTigger</a></p>
+</section>
+<section>
+<section id="appendix-notions" class="title-slide slide level1 center">
+<h1>Appendix: notions</h1>
+
+</section>
+<section id="embeddings" class="slide level2">
+<h2>Embeddings</h2>
+<p>Vector representations of a text, produced by a model trained to preserve meaning: similar texts end up close to each other.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/embeddings.jpg" class="quarto-figure quarto-figure-center" height="380"></p>
+</figure>
+</div>
+<p>Source: <a href="https://www.ibm.com/think/topics/embedding">Joel Barnard, What is embedding?</a>; <a href="https://peerlist.io/manojsde/articles/explain-vector-embeddings-to-your-mom">Manoj Kumar, Explain vector embeddings to your mom</a></p>
+</section>
+<section id="reading-the-scores" class="slide level2">
+<h2>Reading the scores</h2>
+<ul>
+<li><strong>Precision</strong>: among the texts the model labels “gender”, how many really are?</li>
+<li><strong>Recall</strong>: among the texts that really are “gender”, how many does the model find?</li>
+<li><strong>F1</strong>: harmonic mean of precision and recall; <strong>macro F1</strong>: average of the F1 of each label</li>
+<li><strong>Confusion matrix</strong>: where the errors are. Check first that they are not annotation errors</li>
+</ul>
+<p><strong>Loss curves</strong> (train vs.&nbsp;train-eval, by epoch)</p>
+<ul>
+<li>Both still decreasing: the model can learn more, add epochs</li>
+<li>Train-eval going back up: overfitting, the model memorises the train set</li>
+<li>Flat from the start: underfitting</li>
+</ul>
+<p>In all cases, annotating more data helps.</p>
+</section>
+<section id="quick-models-and-bert-models" class="slide level2">
+<h2>Quick models and BERT models</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Quick model</th>
+<th>BERT model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Size</td>
+<td>Hundreds of parameters</td>
+<td>Hundreds of millions</td>
+</tr>
+<tr class="even">
+<td>Pre-training</td>
+<td>None: trained on your data only, from precomputed embeddings</td>
+<td>Pre-trained on very large corpora</td>
+</tr>
+<tr class="odd">
+<td>Training time</td>
+<td>Under 2 minutes, on CPU</td>
+<td>Up to tens of minutes, on GPU</td>
+</tr>
+<tr class="even">
+<td>Used for</td>
+<td>Active learning</td>
+<td>The final classifier</td>
+</tr>
+</tbody>
+</table>
+<p>Choose a BERT model that matches your data: language, and a context window long enough for your texts.</p>
 
 </section></section>
     </div>
@@ -301,19 +447,19 @@
 </div></div>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/dist/reveal.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/dist/reveal.js"></script>
   <!-- reveal.js plugins -->
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/quarto-support/support.js"></script>
   
 
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/notes/notes.js"></script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/search/search.js"></script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/zoom/zoom.js"></script>
-  <script src="2026-07-JADT-slides_files/libs/revealjs/plugin/math/math.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="2026-Namur_files/libs/revealjs/plugin/math/math.js"></script>
   <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
@@ -329,7 +475,7 @@
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
 'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
-'smaller': false,
+'smaller': true,
  
         // Display controls in the bottom right corner
         controls: false,
